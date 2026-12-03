@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>RepasseHub</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2310b981'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>R</text></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="lateral">
+    <div class="marca">
+      <div class="logo">R</div>
+      <div><strong>RepasseHub</strong><small>gestão de repasses</small></div>
+    </div>
+
+    <nav class="menu">
+      <a href="#/painel" data-rota="painel"><span class="ic">⌂</span><span>Início</span></a>
+      <div class="menu-titulo">Carros</div>
+      <a href="#/novos" data-rota="novos"><span class="ic">✦</span><span>Para decidir</span><b class="cont" data-cont="novo"></b></a>
+      <a href="#/anunciados" data-rota="anunciados"><span class="ic">↗</span><span>Anunciados</span><b class="cont neutro" data-cont="anunciados"></b></a>
+      <a href="#/vendidos" data-rota="vendidos"><span class="ic">✓</span><span>Vendidos</span><b class="cont neutro" data-cont="vendido"></b></a>
+      <a href="#/descartados" data-rota="descartados"><span class="ic">⊘</span><span>Não anunciados</span><b class="cont neutro" data-cont="descartado"></b></a>
+      <a href="#/todos" data-rota="todos"><span class="ic">≡</span><span>Todos os carros</span></a>
+      <div class="menu-titulo">Negócio</div>
+      <a href="#/clientes" data-rota="clientes"><span class="ic">☺</span><span>Clientes</span><b class="cont neutro" data-cont="clientes"></b></a>
+      <a href="#/dinheiro" data-rota="dinheiro"><span class="ic">$</span><span>Dinheiro</span></a>
+      <a href="#/perguntar" data-rota="perguntar"><span class="ic">?</span><span>Perguntar</span></a>
+      <div class="menu-titulo">Sistema</div>
+      <a href="#/grupos" data-rota="grupos"><span class="ic">◎</span><span>Grupos</span></a>
+      <a href="#/config" data-rota="config"><span class="ic">⚙</span><span>Configurações</span></a>
+    </nav>
+
+    <div class="usuario-box" id="usuarioBox"></div>
+    <button class="zap" id="zapStatus" type="button">
+      <span class="ponto"></span>
+      <span class="zap-txt"><strong>WhatsApp</strong><small>carregando…</small></span>
+    </button>
+  </aside>
+
+  <main class="conteudo" id="conteudo"></main>
+
+  <nav class="abas-celular">
+    <a href="#/painel" data-rota="painel"><span>⌂</span>Início</a>
+    <a href="#/novos" data-rota="novos"><span>✦</span>Decidir<b class="cont" data-cont="novo"></b></a>
+    <a href="#/anunciados" data-rota="anunciados"><span>↗</span>Anunciados</a>
+    <a href="#/clientes" data-rota="clientes"><span>☺</span>Clientes</a>
+    <a href="#/mais" data-rota="mais"><span>☰</span>Mais</a>
+  </nav>
+
+  <div class="gaveta-fundo" id="gavetaFundo"></div>
+  <aside class="gaveta" id="gaveta" aria-hidden="true"></aside>
+  <div class="modal-fundo" id="modalFundo"><div class="modal" id="modal"></div></div>
+  <div class="login" id="login" hidden></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
